@@ -1,0 +1,8 @@
+PASS: every gate is green. Next: render_board.
+
+[ok]   sentence-facts: The sentence states nothing beyond the facts given.
+[ok]   symbol-meaning: The symbol says one thing: "A bike wheel lit like the moon: the workshop that turns at night."
+[ok]   contrast: All 5 text pairs pass: body text (ink on paper) #17101F/#F4F1F7 = 16.61:1 (needs 4.5:1); logo and headings (Sign on paper) #E840AA/#F4F1F7 = 3.27:1 (needs 3:1); text on primary block (ink on Sign) #17101F/#E840AA = 5.08:1 (needs 4.5:1); text on accent block (ink on Loan bike) #17101F/#F2B01E = 9.74:1 (needs 4.5:1); text on support block (paper on Inner tube) #F4F1F7/#5B4B6E = 7.01:1 (needs 4.5:1).
+[ok]   favicon-16: Reads at 16px (ink 57%, 1 part(s), 6 opening(s), 126 solid pixels).
+[ok]   font-licence: All fonts are OFL (free for commercial use): unbounded, instrument-sans, dm-mono.
+[ok]   default-brand: Not a default brand: artisan 1/4 (thin line icon); startup 0/5; monogram 0/4; luxury 2/5 (black as the main colour, gold).

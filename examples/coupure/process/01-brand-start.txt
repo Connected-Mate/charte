@@ -1,0 +1,264 @@
+BRAND START. Nothing is drawn yet. Work in this order:
+1. No essential fact is missing.
+2. Write the one sentence only this business can say, using only the facts given. Test: swap in a competitor's name. If the sentence is still true, it is not the sentence.
+3. Propose exactly 3 directions (sentence, symbol idea said out loud, colour space, type mood). Recommend one.
+4. Stay away from the four default brands: artisan (cream background, terracotta, name in a serif, thin line icon); startup (purple-to-blue gradient, lowercase rounded name, soft blob); monogram (one letter in a circle); luxury (black, gold, thin widely spaced capitals).
+
+Worksheet and spec skeleton:
+{
+  "step": "brand_start",
+  "rule": "Invent nothing. Every word of the sentence must come from the facts below. If a fact is missing, ask the owner; do not fill the gap.",
+  "facts": [
+    {
+      "id": "F1",
+      "text": "Made for restaurants with split shifts: lunch service, a break, dinner service"
+    },
+    {
+      "id": "F2",
+      "text": "Staff get the rota and swap shifts by text message, with no app to install"
+    },
+    {
+      "id": "F3",
+      "text": "It refuses any rota that breaks the 11 hours of rest the law requires between two days"
+    },
+    {
+      "id": "F4",
+      "text": "The rota goes out every Thursday at 3 pm"
+    },
+    {
+      "id": "F5",
+      "text": "29 euros a month per restaurant, whatever the size of the team"
+    },
+    {
+      "id": "F6",
+      "text": "Built in Nantes by Inès, head waiter for nine years, and used by 140 restaurants"
+    }
+  ],
+  "description": "A rota tool for restaurants that close between lunch and dinner. I was a head waiter for nine years and I built the thing I never had: the week's rota, sent by text, that the team can swap without calling me.",
+  "missing_facts": {
+    "instruction": "Nothing essential is missing. Go on.",
+    "questions": []
+  },
+  "sentence": {
+    "prompt": "Write the one sentence only this business can say, using only the facts given. Test: swap in a competitor's name. If the sentence is still true, it is not the sentence.",
+    "rules": [
+      "One sentence, plain words, no adjectives of praise (best, unique, quality, passion).",
+      "No number, place, name or claim that is not in the facts.",
+      "Say which facts it stands on (F1, F2...)."
+    ]
+  },
+  "competitors": {
+    "list": [
+      {
+        "name": "Plannio",
+        "colours": [
+          "#2F6BFF"
+        ],
+        "note": "generic staff planning, per-user price"
+      },
+      {
+        "name": "Shiftly",
+        "colours": [
+          "#6C4CF1"
+        ],
+        "note": "retail and restaurants, purple gradient"
+      },
+      {
+        "name": "Kitchn Rota",
+        "colours": [
+          "#19B37B"
+        ],
+        "note": "UK tool, app only"
+      },
+      {
+        "name": "Staffeo",
+        "colours": [
+          "#FF5A4E"
+        ],
+        "note": "HR suite with payroll"
+      }
+    ],
+    "colours_taken": [
+      "#2F6BFF",
+      "#6C4CF1",
+      "#19B37B",
+      "#FF5A4E"
+    ],
+    "hues_taken": [
+      {
+        "h": 27.8,
+        "count": 1
+      },
+      {
+        "h": 161.4,
+        "count": 1
+      },
+      {
+        "h": 263.9,
+        "count": 1
+      },
+      {
+        "h": 284.7,
+        "count": 1
+      }
+    ],
+    "free_space": [
+      {
+        "from": 27.8,
+        "to": 161.4,
+        "width": 133.6
+      },
+      {
+        "from": 284.7,
+        "to": 27.8,
+        "width": 103.1
+      },
+      {
+        "from": 161.4,
+        "to": 263.9,
+        "width": 102.5
+      },
+      {
+        "from": 263.9,
+        "to": 284.7,
+        "width": 20.8
+      }
+    ],
+    "instruction": "These colours are owned nearby. The brand colour must come from the free space: call colour_space with this list."
+  },
+  "directions": {
+    "instruction": "Propose exactly 3 directions to the owner, then recommend one and say why in one line. Draw nothing until the owner has chosen.",
+    "count": 3,
+    "each_direction_has": {
+      "title": "Two or three words",
+      "sentence": "The sentence, as this direction says it (same facts, different angle)",
+      "symbol_idea": "The symbol said out loud in one line: one real thing, e.g. \"a loaf sliced once, the two halves are the two bakes of the day\"",
+      "colour_space": "Which free part of the colour space it takes, and which competitor colours it stays away from",
+      "type_mood": "The feel of the letters in plain words (e.g. \"heavy, tight, lowercase, like a stamp\")"
+    },
+    "the_3_must_differ": "Different symbol idea, different colour space and different type mood in each. Three shades of the same idea is one direction.",
+    "recommend": "Name the one you would pick and the fact that decides it."
+  },
+  "avoid": {
+    "instruction": "These are the four default brands. Sharing three features with one of them means the idea is missing: go back to the sentence.",
+    "default_brands": [
+      {
+        "name": "artisan",
+        "looks_like": "cream background, terracotta, name in a serif, thin line icon"
+      },
+      {
+        "name": "startup",
+        "looks_like": "purple-to-blue gradient, lowercase rounded name, soft blob"
+      },
+      {
+        "name": "monogram",
+        "looks_like": "one letter in a circle"
+      },
+      {
+        "name": "luxury",
+        "looks_like": "black, gold, thin widely spaced capitals"
+      }
+    ]
+  },
+  "spec_skeleton": {
+    "slug": "coupure",
+    "name": "Coupure",
+    "business": {
+      "description": "A rota tool for restaurants that close between lunch and dinner. I was a head waiter for nine years and I built the thing I never had: the week's rota, sent by text, that the team can swap without calling me.",
+      "facts": [
+        "Made for restaurants with split shifts: lunch service, a break, dinner service",
+        "Staff get the rota and swap shifts by text message, with no app to install",
+        "It refuses any rota that breaks the 11 hours of rest the law requires between two days",
+        "The rota goes out every Thursday at 3 pm",
+        "29 euros a month per restaurant, whatever the size of the team",
+        "Built in Nantes by Inès, head waiter for nine years, and used by 140 restaurants"
+      ],
+      "competitors": [
+        {
+          "colours": [
+            "#2F6BFF"
+          ],
+          "name": "Plannio",
+          "note": "generic staff planning, per-user price"
+        },
+        {
+          "colours": [
+            "#6C4CF1"
+          ],
+          "name": "Shiftly",
+          "note": "retail and restaurants, purple gradient"
+        },
+        {
+          "colours": [
+            "#19B37B"
+          ],
+          "name": "Kitchn Rota",
+          "note": "UK tool, app only"
+        },
+        {
+          "colours": [
+            "#FF5A4E"
+          ],
+          "name": "Staffeo",
+          "note": "HR suite with payroll"
+        }
+      ],
+      "audience": "Owners and managers of independent restaurants with 5 to 30 staff",
+      "locale": "en"
+    },
+    "sentence": "TODO: the one sentence, from the facts only",
+    "direction": {
+      "title": "TODO: the chosen direction",
+      "rationale": "TODO: why this one, in one line"
+    },
+    "symbol": {
+      "grid": 24,
+      "shapes": [],
+      "meaning": "TODO: what the symbol is, said out loud in one line"
+    },
+    "wordmark": {
+      "text": "Coupure",
+      "font": "TODO: id from list_fonts",
+      "weight": 500,
+      "tracking": 0,
+      "case": "as-is"
+    },
+    "palette": [
+      {
+        "name": "TODO",
+        "hex": "#000000",
+        "role": "ink",
+        "share": 10
+      },
+      {
+        "name": "TODO",
+        "hex": "#FFFFFF",
+        "role": "paper",
+        "share": 60
+      },
+      {
+        "name": "TODO",
+        "hex": "#000000",
+        "role": "primary",
+        "share": 25
+      },
+      {
+        "name": "TODO",
+        "hex": "#000000",
+        "role": "accent",
+        "share": 5
+      }
+    ],
+    "type": {
+      "display": "TODO: font id",
+      "text": "TODO: font id"
+    },
+    "world": {},
+    "applications": [
+      "sign",
+      "social",
+      "card"
+    ]
+  },
+  "next": "After the owner picks a direction: colour_space → list_fonts / set_wordmark → draw_symbol → brand_world → check_brand → render_board → render_book → export_brand → blind_test."
+}

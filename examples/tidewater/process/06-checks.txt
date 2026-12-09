@@ -1,0 +1,8 @@
+PASS: every gate is green. Next: render_board.
+
+[ok]   sentence-facts: The sentence states nothing beyond the facts given.
+[ok]   symbol-meaning: The symbol says one thing: "A round loaf sliced once and shifted: the top half is the 6 am bake, the bottom half the 3 pm bake."
+[ok]   contrast: All 5 text pairs pass: body text (ink on paper) #0C2B2A/#F1F5F3 = 13.69:1 (needs 4.5:1); logo and headings (Sea green on paper) #0B7D6C/#F1F5F3 = 4.59:1 (needs 3:1); text on primary block (paper on Sea green) #F1F5F3/#0B7D6C = 4.59:1 (needs 4.5:1); text on accent block (ink on Three o'clock) #0C2B2A/#F2A23A = 7.17:1 (needs 4.5:1); text on support block (ink on Foam) #0C2B2A/#BFE3D8 = 10.9:1 (needs 4.5:1).
+[ok]   favicon-16: Reads at 16px (ink 34%, 2 part(s), 4 opening(s), 81 solid pixels).
+[ok]   font-licence: All fonts are OFL (free for commercial use): familjen-grotesk, schibsted-grotesk, dm-mono.
+[ok]   default-brand: Not a default brand: artisan 0/4; startup 0/5; monogram 0/4; luxury 1/5 (gold).

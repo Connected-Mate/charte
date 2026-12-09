@@ -1,0 +1,264 @@
+BRAND START. Nothing is drawn yet. Work in this order:
+1. No essential fact is missing.
+2. Write the one sentence only this business can say, using only the facts given. Test: swap in a competitor's name. If the sentence is still true, it is not the sentence.
+3. Propose exactly 3 directions (sentence, symbol idea said out loud, colour space, type mood). Recommend one.
+4. Stay away from the four default brands: artisan (cream background, terracotta, name in a serif, thin line icon); startup (purple-to-blue gradient, lowercase rounded name, soft blob); monogram (one letter in a circle); luxury (black, gold, thin widely spaced capitals).
+
+Worksheet and spec skeleton:
+{
+  "step": "brand_start",
+  "rule": "Invent nothing. Every word of the sentence must come from the facts below. If a fact is missing, ask the owner; do not fill the gap.",
+  "facts": [
+    {
+      "id": "F1",
+      "text": "Open from 7 pm to 3 am, six nights a week, closed on Mondays"
+    },
+    {
+      "id": "F2",
+      "text": "A puncture is fixed in 20 minutes or the repair is free"
+    },
+    {
+      "id": "F3",
+      "text": "Seven customers out of ten are delivery riders in the middle of a shift"
+    },
+    {
+      "id": "F4",
+      "text": "A loan bike is lent free while yours is on the stand"
+    },
+    {
+      "id": "F5",
+      "text": "The workshop is under a railway arch, cours Gambetta, in La Guillotière, Lyon"
+    },
+    {
+      "id": "F6",
+      "text": "Opened in 2022 by Samir, who rode as a courier for six years"
+    }
+  ],
+  "description": "A bike repair workshop in Lyon that opens when the other shops close. Most of the people who come in are delivery riders in the middle of their shift, so we fix the bike while they wait.",
+  "missing_facts": {
+    "instruction": "Nothing essential is missing. Go on.",
+    "questions": []
+  },
+  "sentence": {
+    "prompt": "Write the one sentence only this business can say, using only the facts given. Test: swap in a competitor's name. If the sentence is still true, it is not the sentence.",
+    "rules": [
+      "One sentence, plain words, no adjectives of praise (best, unique, quality, passion).",
+      "No number, place, name or claim that is not in the facts.",
+      "Say which facts it stands on (F1, F2...)."
+    ]
+  },
+  "competitors": {
+    "list": [
+      {
+        "name": "Décathlon Atelier",
+        "colours": [
+          "#0082C3"
+        ],
+        "note": "chain, closes at 8 pm"
+      },
+      {
+        "name": "Cyclable",
+        "colours": [
+          "#8DB92E"
+        ],
+        "note": "city bikes, daytime"
+      },
+      {
+        "name": "La P'tite Rustine",
+        "colours": [
+          "#E8601C"
+        ],
+        "note": "self-repair co-op"
+      },
+      {
+        "name": "Vélo Station",
+        "colours": [
+          "#D7262E"
+        ],
+        "note": "sales first, repairs by appointment"
+      }
+    ],
+    "colours_taken": [
+      "#0082C3",
+      "#8DB92E",
+      "#E8601C",
+      "#D7262E"
+    ],
+    "hues_taken": [
+      {
+        "h": 25.4,
+        "count": 1
+      },
+      {
+        "h": 42.5,
+        "count": 1
+      },
+      {
+        "h": 126,
+        "count": 1
+      },
+      {
+        "h": 241.4,
+        "count": 1
+      }
+    ],
+    "free_space": [
+      {
+        "from": 241.4,
+        "to": 25.4,
+        "width": 144
+      },
+      {
+        "from": 126,
+        "to": 241.4,
+        "width": 115.4
+      },
+      {
+        "from": 42.5,
+        "to": 126,
+        "width": 83.5
+      },
+      {
+        "from": 25.4,
+        "to": 42.5,
+        "width": 17.1
+      }
+    ],
+    "instruction": "These colours are owned nearby. The brand colour must come from the free space: call colour_space with this list."
+  },
+  "directions": {
+    "instruction": "Propose exactly 3 directions to the owner, then recommend one and say why in one line. Draw nothing until the owner has chosen.",
+    "count": 3,
+    "each_direction_has": {
+      "title": "Two or three words",
+      "sentence": "The sentence, as this direction says it (same facts, different angle)",
+      "symbol_idea": "The symbol said out loud in one line: one real thing, e.g. \"a loaf sliced once, the two halves are the two bakes of the day\"",
+      "colour_space": "Which free part of the colour space it takes, and which competitor colours it stays away from",
+      "type_mood": "The feel of the letters in plain words (e.g. \"heavy, tight, lowercase, like a stamp\")"
+    },
+    "the_3_must_differ": "Different symbol idea, different colour space and different type mood in each. Three shades of the same idea is one direction.",
+    "recommend": "Name the one you would pick and the fact that decides it."
+  },
+  "avoid": {
+    "instruction": "These are the four default brands. Sharing three features with one of them means the idea is missing: go back to the sentence.",
+    "default_brands": [
+      {
+        "name": "artisan",
+        "looks_like": "cream background, terracotta, name in a serif, thin line icon"
+      },
+      {
+        "name": "startup",
+        "looks_like": "purple-to-blue gradient, lowercase rounded name, soft blob"
+      },
+      {
+        "name": "monogram",
+        "looks_like": "one letter in a circle"
+      },
+      {
+        "name": "luxury",
+        "looks_like": "black, gold, thin widely spaced capitals"
+      }
+    ]
+  },
+  "spec_skeleton": {
+    "slug": "nocturne",
+    "name": "Nocturne",
+    "business": {
+      "description": "A bike repair workshop in Lyon that opens when the other shops close. Most of the people who come in are delivery riders in the middle of their shift, so we fix the bike while they wait.",
+      "facts": [
+        "Open from 7 pm to 3 am, six nights a week, closed on Mondays",
+        "A puncture is fixed in 20 minutes or the repair is free",
+        "Seven customers out of ten are delivery riders in the middle of a shift",
+        "A loan bike is lent free while yours is on the stand",
+        "The workshop is under a railway arch, cours Gambetta, in La Guillotière, Lyon",
+        "Opened in 2022 by Samir, who rode as a courier for six years"
+      ],
+      "competitors": [
+        {
+          "colours": [
+            "#0082C3"
+          ],
+          "name": "Décathlon Atelier",
+          "note": "chain, closes at 8 pm"
+        },
+        {
+          "colours": [
+            "#8DB92E"
+          ],
+          "name": "Cyclable",
+          "note": "city bikes, daytime"
+        },
+        {
+          "colours": [
+            "#E8601C"
+          ],
+          "name": "La P'tite Rustine",
+          "note": "self-repair co-op"
+        },
+        {
+          "colours": [
+            "#D7262E"
+          ],
+          "name": "Vélo Station",
+          "note": "sales first, repairs by appointment"
+        }
+      ],
+      "audience": "Delivery riders and night workers in Lyon who cannot stop riding for a day",
+      "locale": "en"
+    },
+    "sentence": "TODO: the one sentence, from the facts only",
+    "direction": {
+      "title": "TODO: the chosen direction",
+      "rationale": "TODO: why this one, in one line"
+    },
+    "symbol": {
+      "grid": 24,
+      "shapes": [],
+      "meaning": "TODO: what the symbol is, said out loud in one line"
+    },
+    "wordmark": {
+      "text": "Nocturne",
+      "font": "TODO: id from list_fonts",
+      "weight": 500,
+      "tracking": 0,
+      "case": "as-is"
+    },
+    "palette": [
+      {
+        "name": "TODO",
+        "hex": "#000000",
+        "role": "ink",
+        "share": 10
+      },
+      {
+        "name": "TODO",
+        "hex": "#FFFFFF",
+        "role": "paper",
+        "share": 60
+      },
+      {
+        "name": "TODO",
+        "hex": "#000000",
+        "role": "primary",
+        "share": 25
+      },
+      {
+        "name": "TODO",
+        "hex": "#000000",
+        "role": "accent",
+        "share": 5
+      }
+    ],
+    "type": {
+      "display": "TODO: font id",
+      "text": "TODO: font id"
+    },
+    "world": {},
+    "applications": [
+      "sign",
+      "social",
+      "card"
+    ]
+  },
+  "next": "After the owner picks a direction: colour_space → list_fonts / set_wordmark → draw_symbol → brand_world → check_brand → render_board → render_book → export_brand → blind_test."
+}

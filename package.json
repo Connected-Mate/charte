@@ -1,0 +1,27 @@
+{
+  "name": "charte",
+  "version": "0.1.0",
+  "description": "Brand identity like a real studio, from Claude. MCP server + /brand skill: sentence first, colour nobody owns, vector logo, brand board, 15-page brand book, blind test.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "charte-server": "src/server.js"
+  },
+  "scripts": {
+    "server": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "examples": "node scripts/build-examples.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "culori": "^4.0.2",
+    "opentype.js": "^2.0.0",
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.65.2",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  }
+}

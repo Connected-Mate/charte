@@ -1,0 +1,26 @@
+/* Nocturne — brand tokens, made with Charte */
+:root {
+  --colour-ink: #17101F;
+  --colour-three-a-m: #17101F;
+  --colour-paper: #F4F1F7;
+  --colour-arc-light: #F4F1F7;
+  --colour-primary: #E840AA;
+  --colour-sign: #E840AA;
+  --colour-accent: #F2B01E;
+  --colour-loan-bike: #F2B01E;
+  --colour-support: #5B4B6E;
+  --colour-inner-tube: #5B4B6E;
+  --font-display: "Unbounded", system-ui, sans-serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --font-detail: "DM Mono", ui-monospace, monospace;
+  --type-ratio: 1.25;
+  --type-xs: 0.64rem;
+  --type-sm: 0.8rem;
+  --type-base: 1rem;
+  --type-md: 1.25rem;
+  --type-lg: 1.563rem;
+  --type-xl: 1.953rem;
+  --type-2xl: 2.441rem;
+  --type-3xl: 3.052rem;
+  --type-4xl: 3.815rem;
+}

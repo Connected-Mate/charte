@@ -1,0 +1,8 @@
+PASS: every gate is green. Next: render_board.
+
+[ok]   sentence-facts: The sentence states nothing beyond the facts given.
+[ok]   symbol-meaning: The symbol says one thing: "One day on the rota: lunch, the break left empty, dinner."
+[ok]   contrast: All 5 text pairs pass: body text (ink on paper) #221A24/#F3F3F0 = 15.22:1 (needs 4.5:1); logo and headings (Mustard on paper) #B67C00/#F3F3F0 = 3.22:1 (needs 3:1); text on primary block (ink on Mustard) #221A24/#B67C00 = 4.73:1 (needs 4.5:1); text on accent block (ink on Ticket) #221A24/#F2C230 = 10.1:1 (needs 4.5:1); text on support block (paper on House red) #F3F3F0/#7A2E3B = 8.28:1 (needs 4.5:1).
+[ok]   favicon-16: Reads at 16px (ink 39%, 3 part(s), 1 opening(s), 92 solid pixels).
+[ok]   font-licence: All fonts are OFL (free for commercial use): young-serif, dm-sans, dm-mono.
+[ok]   default-brand: Not a default brand: artisan 1/4 (name set in a serif); startup 0/5; monogram 0/4; luxury 1/5 (gold).

@@ -1,0 +1,189 @@
+{
+  "slug": "nocturne",
+  "name": "Nocturne",
+  "business": {
+    "description": "A bike repair workshop in Lyon that opens when the other shops close. Most of the people who come in are delivery riders in the middle of their shift, so we fix the bike while they wait.",
+    "facts": [
+      "Open from 7 pm to 3 am, six nights a week, closed on Mondays",
+      "A puncture is fixed in 20 minutes or the repair is free",
+      "Seven customers out of ten are delivery riders in the middle of a shift",
+      "A loan bike is lent free while yours is on the stand",
+      "The workshop is under a railway arch, cours Gambetta, in La Guillotière, Lyon",
+      "Opened in 2022 by Samir, who rode as a courier for six years"
+    ],
+    "competitors": [
+      {
+        "name": "Décathlon Atelier",
+        "colours": [
+          "#0082C3"
+        ],
+        "note": "chain, closes at 8 pm"
+      },
+      {
+        "name": "Cyclable",
+        "colours": [
+          "#8DB92E"
+        ],
+        "note": "city bikes, daytime"
+      },
+      {
+        "name": "La P'tite Rustine",
+        "colours": [
+          "#E8601C"
+        ],
+        "note": "self-repair co-op"
+      },
+      {
+        "name": "Vélo Station",
+        "colours": [
+          "#D7262E"
+        ],
+        "note": "sales first, repairs by appointment"
+      }
+    ],
+    "audience": "Delivery riders and night workers in Lyon who cannot stop riding for a day",
+    "locale": "en"
+  },
+  "sentence": "The bike workshop in Lyon that is open while the couriers ride: 7 pm to 3 am, a puncture fixed in 20 minutes or it is free.",
+  "tagline": "Open while you ride.",
+  "direction": {
+    "title": "The lit wheel",
+    "rationale": "The opening hours are the one thing no other workshop in the city can say, so the night is the brand."
+  },
+  "symbol": {
+    "grid": 24,
+    "meaning": "A bike wheel lit like the moon: the workshop that turns at night.",
+    "shapes": [
+      {
+        "type": "arc",
+        "cx": 12,
+        "cy": 12,
+        "r": 10.4,
+        "start": 0,
+        "end": 360,
+        "width": 3,
+        "fill": "primary"
+      },
+      {
+        "type": "rect",
+        "x": 11.25,
+        "y": 3,
+        "w": 1.5,
+        "h": 18,
+        "fill": "primary",
+        "transform": "rotate(30 12 12)"
+      },
+      {
+        "type": "rect",
+        "x": 11.25,
+        "y": 3,
+        "w": 1.5,
+        "h": 18,
+        "fill": "primary",
+        "transform": "rotate(90 12 12)"
+      },
+      {
+        "type": "rect",
+        "x": 11.25,
+        "y": 3,
+        "w": 1.5,
+        "h": 18,
+        "fill": "primary",
+        "transform": "rotate(150 12 12)"
+      },
+      {
+        "type": "circle",
+        "cx": 12,
+        "cy": 12,
+        "r": 2.2,
+        "fill": "primary"
+      },
+      {
+        "type": "path",
+        "d": "M12 2.9 A9.1 9.1 0 1 0 12 21.1 A4.2 9.1 0 1 1 12 2.9 Z",
+        "fill": "primary"
+      }
+    ]
+  },
+  "wordmark": {
+    "text": "Nocturne",
+    "font": "unbounded",
+    "weight": 700,
+    "tracking": -10,
+    "case": "as-is",
+    "tweak": {
+      "letter": 1,
+      "kind": "swap-symbol",
+      "note": "The o is the wheel."
+    }
+  },
+  "palette": [
+    {
+      "name": "Three a.m.",
+      "hex": "#17101F",
+      "role": "ink",
+      "share": 45,
+      "note": "The street when the workshop is open."
+    },
+    {
+      "name": "Arc light",
+      "hex": "#F4F1F7",
+      "role": "paper",
+      "share": 20,
+      "note": "The strip light under the arch."
+    },
+    {
+      "name": "Sign",
+      "hex": "#E840AA",
+      "role": "primary",
+      "share": 25,
+      "note": "The lit sign: the colour no bike shop in Lyon has."
+    },
+    {
+      "name": "Loan bike",
+      "hex": "#F2B01E",
+      "role": "accent",
+      "share": 5,
+      "note": "The yellow loan bikes. Small touches only."
+    },
+    {
+      "name": "Inner tube",
+      "hex": "#5B4B6E",
+      "role": "support",
+      "share": 5,
+      "note": "Quiet text and lines on dark."
+    }
+  ],
+  "type": {
+    "display": "unbounded",
+    "text": "instrument-sans",
+    "detail": "dm-mono"
+  },
+  "world": {
+    "gradient": {
+      "stops": [
+        "#17101F",
+        "#6A1E66",
+        "#E840AA"
+      ],
+      "angle": 150,
+      "grain": 0.4
+    },
+    "pattern": {
+      "kind": "repeat",
+      "scale": 1
+    },
+    "images": [
+      "../photos/nocturne-truing-stand.jpg",
+      "../photos/nocturne-night-street.jpg"
+    ],
+    "treatment": "duotone"
+  },
+  "applications": [
+    "sign",
+    "card",
+    "social",
+    "poster",
+    "van"
+  ]
+}

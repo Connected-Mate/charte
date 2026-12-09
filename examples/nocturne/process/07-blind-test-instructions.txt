@@ -1,0 +1,24 @@
+BLIND TEST: run it now, do not answer the questions yourself (you know the brief, so your answers do not count).
+
+1. Start a fresh sub-agent with no context. Give it ONLY the image below and the prompt below. Do not give it the sentence, the name of the method, the spec or any hint.
+   Image: examples/nocturne/board.png
+   Prompt for the viewer:
+   | You are shown one image and nothing else. You know nothing about who made it or why.
+   | Look at it and answer these five questions, one or two lines each, saying only what you see:
+   | 1. What kind of business is this?
+   | 2. Who is it for?
+   | 3. What would you expect to pay?
+   | 4. What's the one thing you remember?
+   | 5. Does anything look generic?
+   | Do not guess what the answer is supposed to be. If something is unclear, say it is unclear.
+
+2. Copy its five answers word for word.
+
+3. Compare with the sentence: The bike workshop in Lyon that is open while the couriers ride: 7 pm to 3 am, a puncture fixed in 20 minutes or it is free.
+   - Kind of business: does the viewer name the real one? If not, the brand says something else.
+   - Who it is for: does it match the real customers in the facts?
+   - Price: is the expected price the real price level? Too cheap or too expensive both mislead.
+   - The one thing remembered: is it the idea in the sentence (the symbol, the colour, the fact)? If it is something else, or nothing, the idea is not visible yet.
+   - Generic: anything the viewer calls generic must be changed, starting with what they named.
+
+4. Pass only if the business, the audience and the remembered thing all match the sentence and nothing is called generic. Otherwise say what missed, fix that part (go back to the sentence if the remembered thing is wrong), render the board again and run a new blind test with a new fresh viewer.

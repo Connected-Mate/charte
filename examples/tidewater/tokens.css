@@ -1,0 +1,26 @@
+/* Tidewater — brand tokens, made with Charte */
+:root {
+  --colour-ink: #0C2B2A;
+  --colour-harbour-at-six: #0C2B2A;
+  --colour-paper: #F1F5F3;
+  --colour-flour: #F1F5F3;
+  --colour-primary: #0B7D6C;
+  --colour-sea-green: #0B7D6C;
+  --colour-accent: #F2A23A;
+  --colour-three-o-clock: #F2A23A;
+  --colour-support: #BFE3D8;
+  --colour-foam: #BFE3D8;
+  --font-display: "Familjen Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-detail: "DM Mono", ui-monospace, monospace;
+  --type-ratio: 1.25;
+  --type-xs: 0.64rem;
+  --type-sm: 0.8rem;
+  --type-base: 1rem;
+  --type-md: 1.25rem;
+  --type-lg: 1.563rem;
+  --type-xl: 1.953rem;
+  --type-2xl: 2.441rem;
+  --type-3xl: 3.052rem;
+  --type-4xl: 3.815rem;
+}

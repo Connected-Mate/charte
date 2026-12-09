@@ -1,0 +1,267 @@
+BRAND START. Nothing is drawn yet. Work in this order:
+1. No essential fact is missing.
+2. Write the one sentence only this business can say, using only the facts given. Test: swap in a competitor's name. If the sentence is still true, it is not the sentence.
+3. Propose exactly 3 directions (sentence, symbol idea said out loud, colour space, type mood). Recommend one.
+4. Stay away from the four default brands: artisan (cream background, terracotta, name in a serif, thin line icon); startup (purple-to-blue gradient, lowercase rounded name, soft blob); monogram (one letter in a circle); luxury (black, gold, thin widely spaced capitals).
+
+Worksheet and spec skeleton:
+{
+  "step": "brand_start",
+  "rule": "Invent nothing. Every word of the sentence must come from the facts below. If a fact is missing, ask the owner; do not fill the gap.",
+  "facts": [
+    {
+      "id": "F1",
+      "text": "Four hectares of ropes in the Trieux estuary, off Lézardrieux"
+    },
+    {
+      "id": "F2",
+      "text": "Cut by hand, only on the 12 days a month when the tide goes low enough"
+    },
+    {
+      "id": "F3",
+      "text": "Three seaweeds: royal kombu, wakame and dulse"
+    },
+    {
+      "id": "F4",
+      "text": "Dried within 6 hours of the cut, in a former oyster shed"
+    },
+    {
+      "id": "F5",
+      "text": "Sold to 30 restaurants and on the Paimpol market every Tuesday"
+    },
+    {
+      "id": "F6",
+      "text": "Run by two sisters, Maëlle and Enora Le Goff, since 2017"
+    }
+  ],
+  "description": "We are two sisters and we grow seaweed on ropes in the Trieux estuary, in Brittany. We cut it by hand when the tide is low enough, dry it the same day and sell it to cooks.",
+  "missing_facts": {
+    "instruction": "Nothing essential is missing. Go on.",
+    "questions": []
+  },
+  "sentence": {
+    "prompt": "Write the one sentence only this business can say, using only the facts given. Test: swap in a competitor's name. If the sentence is still true, it is not the sentence.",
+    "rules": [
+      "One sentence, plain words, no adjectives of praise (best, unique, quality, passion).",
+      "No number, place, name or claim that is not in the facts.",
+      "Say which facts it stands on (F1, F2...)."
+    ]
+  },
+  "competitors": {
+    "list": [
+      {
+        "name": "Algues d'Armor",
+        "colours": [
+          "#009B8E"
+        ],
+        "note": "supermarket jars"
+      },
+      {
+        "name": "Maison Penn ar Bed",
+        "colours": [
+          "#1B3A6B"
+        ],
+        "note": "tinned fish and seaweed, gift shops"
+      },
+      {
+        "name": "Bio-Goémon",
+        "colours": [
+          "#5B8C2A"
+        ],
+        "note": "organic shops"
+      },
+      {
+        "name": "Côte & Récolte",
+        "colours": [
+          "#EFE6D2",
+          "#55602F"
+        ],
+        "note": "kraft paper, hand-drawn frond"
+      }
+    ],
+    "colours_taken": [
+      "#009B8E",
+      "#1B3A6B",
+      "#5B8C2A",
+      "#EFE6D2",
+      "#55602F"
+    ],
+    "hues_taken": [
+      {
+        "h": 119.7,
+        "count": 1
+      },
+      {
+        "h": 132.3,
+        "count": 1
+      },
+      {
+        "h": 184.5,
+        "count": 1
+      },
+      {
+        "h": 259.2,
+        "count": 1
+      }
+    ],
+    "free_space": [
+      {
+        "from": 259.2,
+        "to": 119.7,
+        "width": 220.5
+      },
+      {
+        "from": 184.5,
+        "to": 259.2,
+        "width": 74.7
+      },
+      {
+        "from": 132.3,
+        "to": 184.5,
+        "width": 52.2
+      },
+      {
+        "from": 119.7,
+        "to": 132.3,
+        "width": 12.6
+      }
+    ],
+    "instruction": "These colours are owned nearby. The brand colour must come from the free space: call colour_space with this list."
+  },
+  "directions": {
+    "instruction": "Propose exactly 3 directions to the owner, then recommend one and say why in one line. Draw nothing until the owner has chosen.",
+    "count": 3,
+    "each_direction_has": {
+      "title": "Two or three words",
+      "sentence": "The sentence, as this direction says it (same facts, different angle)",
+      "symbol_idea": "The symbol said out loud in one line: one real thing, e.g. \"a loaf sliced once, the two halves are the two bakes of the day\"",
+      "colour_space": "Which free part of the colour space it takes, and which competitor colours it stays away from",
+      "type_mood": "The feel of the letters in plain words (e.g. \"heavy, tight, lowercase, like a stamp\")"
+    },
+    "the_3_must_differ": "Different symbol idea, different colour space and different type mood in each. Three shades of the same idea is one direction.",
+    "recommend": "Name the one you would pick and the fact that decides it."
+  },
+  "avoid": {
+    "instruction": "These are the four default brands. Sharing three features with one of them means the idea is missing: go back to the sentence.",
+    "default_brands": [
+      {
+        "name": "artisan",
+        "looks_like": "cream background, terracotta, name in a serif, thin line icon"
+      },
+      {
+        "name": "startup",
+        "looks_like": "purple-to-blue gradient, lowercase rounded name, soft blob"
+      },
+      {
+        "name": "monogram",
+        "looks_like": "one letter in a circle"
+      },
+      {
+        "name": "luxury",
+        "looks_like": "black, gold, thin widely spaced capitals"
+      }
+    ]
+  },
+  "spec_skeleton": {
+    "slug": "estran",
+    "name": "Estran",
+    "business": {
+      "description": "We are two sisters and we grow seaweed on ropes in the Trieux estuary, in Brittany. We cut it by hand when the tide is low enough, dry it the same day and sell it to cooks.",
+      "facts": [
+        "Four hectares of ropes in the Trieux estuary, off Lézardrieux",
+        "Cut by hand, only on the 12 days a month when the tide goes low enough",
+        "Three seaweeds: royal kombu, wakame and dulse",
+        "Dried within 6 hours of the cut, in a former oyster shed",
+        "Sold to 30 restaurants and on the Paimpol market every Tuesday",
+        "Run by two sisters, Maëlle and Enora Le Goff, since 2017"
+      ],
+      "competitors": [
+        {
+          "colours": [
+            "#009B8E"
+          ],
+          "name": "Algues d'Armor",
+          "note": "supermarket jars"
+        },
+        {
+          "colours": [
+            "#1B3A6B"
+          ],
+          "name": "Maison Penn ar Bed",
+          "note": "tinned fish and seaweed, gift shops"
+        },
+        {
+          "colours": [
+            "#5B8C2A"
+          ],
+          "name": "Bio-Goémon",
+          "note": "organic shops"
+        },
+        {
+          "colours": [
+            "#EFE6D2",
+            "#55602F"
+          ],
+          "name": "Côte & Récolte",
+          "note": "kraft paper, hand-drawn frond"
+        }
+      ],
+      "audience": "Restaurant cooks in Brittany and people who cook at home and buy at the market",
+      "locale": "en"
+    },
+    "sentence": "TODO: the one sentence, from the facts only",
+    "direction": {
+      "title": "TODO: the chosen direction",
+      "rationale": "TODO: why this one, in one line"
+    },
+    "symbol": {
+      "grid": 24,
+      "shapes": [],
+      "meaning": "TODO: what the symbol is, said out loud in one line"
+    },
+    "wordmark": {
+      "text": "Estran",
+      "font": "TODO: id from list_fonts",
+      "weight": 500,
+      "tracking": 0,
+      "case": "as-is"
+    },
+    "palette": [
+      {
+        "name": "TODO",
+        "hex": "#000000",
+        "role": "ink",
+        "share": 10
+      },
+      {
+        "name": "TODO",
+        "hex": "#FFFFFF",
+        "role": "paper",
+        "share": 60
+      },
+      {
+        "name": "TODO",
+        "hex": "#000000",
+        "role": "primary",
+        "share": 25
+      },
+      {
+        "name": "TODO",
+        "hex": "#000000",
+        "role": "accent",
+        "share": 5
+      }
+    ],
+    "type": {
+      "display": "TODO: font id",
+      "text": "TODO: font id"
+    },
+    "world": {},
+    "applications": [
+      "sign",
+      "social",
+      "card"
+    ]
+  },
+  "next": "After the owner picks a direction: colour_space → list_fonts / set_wordmark → draw_symbol → brand_world → check_brand → render_board → render_book → export_brand → blind_test."
+}

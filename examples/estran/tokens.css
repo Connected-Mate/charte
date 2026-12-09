@@ -1,0 +1,26 @@
+/* Estran — brand tokens, made with Charte */
+:root {
+  --colour-ink: #1E1B2E;
+  --colour-wet-slate: #1E1B2E;
+  --colour-paper: #EEF0F3;
+  --colour-sea-mist: #EEF0F3;
+  --colour-primary: #8E2A5C;
+  --colour-dulse: #8E2A5C;
+  --colour-accent: #D9A21B;
+  --colour-kombu-gold: #D9A21B;
+  --colour-support: #B9AFC6;
+  --colour-low-tide: #B9AFC6;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --font-detail: "IBM Plex Mono", ui-monospace, monospace;
+  --type-ratio: 1.25;
+  --type-xs: 0.64rem;
+  --type-sm: 0.8rem;
+  --type-base: 1rem;
+  --type-md: 1.25rem;
+  --type-lg: 1.563rem;
+  --type-xl: 1.953rem;
+  --type-2xl: 2.441rem;
+  --type-3xl: 3.052rem;
+  --type-4xl: 3.815rem;
+}

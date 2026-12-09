@@ -1,0 +1,222 @@
+[
+  {
+    "id": "instrument-sans",
+    "family": "Instrument Sans",
+    "licence": "OFL-1.1",
+    "style": "sans",
+    "weights": {
+      "400": "InstrumentSans-400.ttf",
+      "500": "InstrumentSans-500.ttf",
+      "700": "InstrumentSans-700.ttf"
+    },
+    "note": "Precise contemporary grotesque, slightly condensed, crisp terminals. Editorial and tidy without feeling corporate.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/instrumentsans",
+    "licenceFile": "instrument-sans/OFL.txt",
+    "copyright": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)"
+  },
+  {
+    "id": "dm-sans",
+    "family": "DM Sans",
+    "licence": "OFL-1.1",
+    "style": "sans",
+    "weights": {
+      "400": "DMSans-400.ttf",
+      "500": "DMSans-500.ttf",
+      "700": "DMSans-700.ttf"
+    },
+    "note": "Low-contrast geometric sans, round and friendly. Very common: only earns its place with a strong tweak.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/dmsans",
+    "licenceFile": "dm-sans/OFL.txt",
+    "copyright": "Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)"
+  },
+  {
+    "id": "space-grotesk",
+    "family": "Space Grotesk",
+    "licence": "OFL-1.1",
+    "style": "sans",
+    "weights": {
+      "400": "SpaceGrotesk-400.ttf",
+      "500": "SpaceGrotesk-500.ttf",
+      "700": "SpaceGrotesk-700.ttf"
+    },
+    "note": "Grotesque with quirky, engineered details (a, G, y). Technical with a human edge.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/spacegrotesk",
+    "licenceFile": "space-grotesk/OFL.txt",
+    "copyright": "Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)"
+  },
+  {
+    "id": "bricolage-grotesque",
+    "family": "Bricolage Grotesque",
+    "licence": "OFL-1.1",
+    "style": "sans",
+    "weights": {
+      "400": "BricolageGrotesque-400.ttf",
+      "500": "BricolageGrotesque-500.ttf",
+      "700": "BricolageGrotesque-700.ttf"
+    },
+    "note": "Expressive grotesque with ink traps and uneven, hand-cut shapes. Lively, a bit rough, lots of voice.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque",
+    "licenceFile": "bricolage-grotesque/OFL.txt",
+    "copyright": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)"
+  },
+  {
+    "id": "familjen-grotesk",
+    "family": "Familjen Grotesk",
+    "licence": "OFL-1.1",
+    "style": "sans",
+    "weights": {
+      "400": "FamiljenGrotesk-400.ttf",
+      "500": "FamiljenGrotesk-500.ttf",
+      "700": "FamiljenGrotesk-700.ttf"
+    },
+    "note": "Warm Scandinavian grotesque, soft and compact. Calm and neighbourly.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/familjengrotesk",
+    "licenceFile": "familjen-grotesk/OFL.txt",
+    "copyright": "Copyright 2021 The Familjen Grotesk Project Authors (https://github.com/Familjen-Sthlm/Familjen-Grotesk)"
+  },
+  {
+    "id": "schibsted-grotesk",
+    "family": "Schibsted Grotesk",
+    "licence": "OFL-1.1",
+    "style": "sans",
+    "weights": {
+      "400": "SchibstedGrotesk-400.ttf",
+      "500": "SchibstedGrotesk-500.ttf",
+      "700": "SchibstedGrotesk-700.ttf"
+    },
+    "note": "Newsroom grotesque: sturdy, wide-open, built for headlines. Direct and trustworthy.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/schibstedgrotesk",
+    "licenceFile": "schibsted-grotesk/OFL.txt",
+    "copyright": "Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)"
+  },
+  {
+    "id": "hanken-grotesk",
+    "family": "Hanken Grotesk",
+    "licence": "OFL-1.1",
+    "style": "sans",
+    "weights": {
+      "400": "HankenGrotesk-400.ttf",
+      "500": "HankenGrotesk-500.ttf",
+      "700": "HankenGrotesk-700.ttf"
+    },
+    "note": "Clean neutral grotesque, even rhythm. Quiet: lets the symbol and colour speak.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/hankengrotesk",
+    "licenceFile": "hanken-grotesk/OFL.txt",
+    "copyright": "Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)"
+  },
+  {
+    "id": "archivo",
+    "family": "Archivo",
+    "licence": "OFL-1.1",
+    "style": "sans",
+    "weights": {
+      "400": "Archivo-400.ttf",
+      "500": "Archivo-500.ttf",
+      "700": "Archivo-700.ttf"
+    },
+    "note": "Strong grotesque made for headlines, tight and assertive. Industrial, sporty.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/archivo",
+    "licenceFile": "archivo/OFL.txt",
+    "copyright": "Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)"
+  },
+  {
+    "id": "syne",
+    "family": "Syne",
+    "licence": "OFL-1.1",
+    "style": "display",
+    "weights": {
+      "400": "Syne-400.ttf",
+      "500": "Syne-500.ttf",
+      "700": "Syne-700.ttf"
+    },
+    "note": "Art-space display sans, gets very wide and odd as it gets bold. Cultural, unconventional.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/syne",
+    "licenceFile": "syne/OFL.txt",
+    "copyright": "Copyright 2017 The Syne Project Authors (https://gitlab.com/bonjour-monde/fonderie/syne-typeface)"
+  },
+  {
+    "id": "unbounded",
+    "family": "Unbounded",
+    "licence": "OFL-1.1",
+    "style": "display",
+    "weights": {
+      "400": "Unbounded-400.ttf",
+      "500": "Unbounded-500.ttf",
+      "700": "Unbounded-700.ttf"
+    },
+    "note": "Very wide rounded display face. Loud and playful; best for short names.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/unbounded",
+    "licenceFile": "unbounded/OFL.txt",
+    "copyright": "Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)"
+  },
+  {
+    "id": "fraunces",
+    "family": "Fraunces",
+    "licence": "OFL-1.1",
+    "style": "serif",
+    "weights": {
+      "400": "Fraunces-400.ttf",
+      "500": "Fraunces-500.ttf",
+      "700": "Fraunces-700.ttf"
+    },
+    "note": "Soft old-style serif with wobble and warmth. Characterful; avoid pairing it with cream and terracotta (artisan default).",
+    "source": "https://github.com/google/fonts/tree/main/ofl/fraunces",
+    "licenceFile": "fraunces/OFL.txt",
+    "copyright": "Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)"
+  },
+  {
+    "id": "young-serif",
+    "family": "Young Serif",
+    "licence": "OFL-1.1",
+    "style": "serif",
+    "weights": {
+      "400": "YoungSerif-400.ttf"
+    },
+    "note": "Heavy, sturdy old-style serif, one weight. Bookish and confident.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/youngserif",
+    "licenceFile": "young-serif/OFL.txt",
+    "copyright": "Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif)"
+  },
+  {
+    "id": "instrument-serif",
+    "family": "Instrument Serif",
+    "licence": "OFL-1.1",
+    "style": "serif",
+    "weights": {
+      "400": "InstrumentSerif-400.ttf"
+    },
+    "note": "Condensed high-contrast display serif, one weight. Elegant and editorial at large sizes.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/instrumentserif",
+    "licenceFile": "instrument-serif/OFL.txt",
+    "copyright": "Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)"
+  },
+  {
+    "id": "dm-mono",
+    "family": "DM Mono",
+    "licence": "OFL-1.1",
+    "style": "mono",
+    "weights": {
+      "400": "DMMono-400.ttf",
+      "500": "DMMono-500.ttf"
+    },
+    "note": "Soft monospace with a relaxed, typewriter feel. Notes, labels, detail lines.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/dmmono",
+    "licenceFile": "dm-mono/OFL.txt",
+    "copyright": "Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)"
+  },
+  {
+    "id": "ibm-plex-mono",
+    "family": "IBM Plex Mono",
+    "licence": "OFL-1.1",
+    "style": "mono",
+    "weights": {
+      "400": "IBMPlexMono-400.ttf",
+      "500": "IBMPlexMono-500.ttf",
+      "700": "IBMPlexMono-700.ttf"
+    },
+    "note": "Engineered monospace with slab details. Technical, precise, good for data and captions.",
+    "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexmono",
+    "licenceFile": "ibm-plex-mono/OFL.txt",
+    "copyright": "Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\""
+  }
+]

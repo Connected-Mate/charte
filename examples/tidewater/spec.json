@@ -1,0 +1,188 @@
+{
+  "slug": "tidewater",
+  "name": "Tidewater",
+  "business": {
+    "description": "A sourdough bakery on the harbour in Margate. The bread comes out twice a day, at 6 in the morning and at 3 in the afternoon.",
+    "facts": [
+      "Bread comes out twice a day",
+      "The first bake comes out at 6 am",
+      "The second bake comes out at 3 pm",
+      "Sourdough only",
+      "On the harbour in Margate"
+    ],
+    "competitors": [
+      {
+        "name": "Old Town Bakehouse",
+        "colours": [
+          "#C4623A",
+          "#F1E6D0"
+        ],
+        "note": "invented: cream and terracotta, serif name, wheat drawing"
+      },
+      {
+        "name": "Cliftonville Loaf",
+        "colours": [
+          "#D9A441"
+        ],
+        "note": "invented: ochre, kraft paper bags"
+      },
+      {
+        "name": "Northdown Crumb",
+        "colours": [
+          "#6B4226"
+        ],
+        "note": "invented: crust brown on black"
+      },
+      {
+        "name": "The Pier Pantry",
+        "colours": [
+          "#1F2F4F"
+        ],
+        "note": "invented: navy and white, anchor"
+      },
+      {
+        "name": "Sands Doughnuts",
+        "colours": [
+          "#EE5D8A"
+        ],
+        "note": "invented: seaside pink"
+      }
+    ],
+    "audience": "People who live in Margate and buy their bread on the way to work or on the way home",
+    "locale": "en"
+  },
+  "sentence": "Bread comes in twice a day, like the tide: 6 am and 3 pm, on the harbour in Margate.",
+  "tagline": "Twice a day, like the tide.",
+  "direction": {
+    "title": "The loaf, sliced once",
+    "rationale": "Every bakery can say sourdough and harbour. Only this one can say twice a day, so the two bakes are the brand."
+  },
+  "symbol": {
+    "grid": 24,
+    "meaning": "A round loaf sliced once and shifted: the top half is the 6 am bake, the bottom half the 3 pm bake.",
+    "shapes": [
+      {
+        "type": "path",
+        "d": "M1.6 11.2 A9 9 0 0 1 19.6 11.2 Z",
+        "fill": "primary"
+      },
+      {
+        "type": "path",
+        "d": "M4.4 12.8 A9 9 0 0 0 22.4 12.8 Z",
+        "fill": "primary"
+      },
+      {
+        "type": "rect",
+        "x": 5.75,
+        "y": 4.4,
+        "w": 1.7,
+        "h": 5.4,
+        "rx": 0.85,
+        "op": "subtract",
+        "transform": "rotate(28 6.6 7.1)"
+      },
+      {
+        "type": "rect",
+        "x": 9.75,
+        "y": 4.4,
+        "w": 1.7,
+        "h": 5.4,
+        "rx": 0.85,
+        "op": "subtract",
+        "transform": "rotate(28 10.6 7.1)"
+      },
+      {
+        "type": "rect",
+        "x": 13.75,
+        "y": 4.4,
+        "w": 1.7,
+        "h": 5.4,
+        "rx": 0.85,
+        "op": "subtract",
+        "transform": "rotate(28 14.6 7.1)"
+      }
+    ]
+  },
+  "wordmark": {
+    "text": "Tidewater",
+    "font": "familjen-grotesk",
+    "weight": 700,
+    "tracking": -12,
+    "case": "as-is",
+    "tweak": {
+      "letter": 4,
+      "kind": "notch",
+      "note": "The w is scored, like the crust."
+    }
+  },
+  "palette": [
+    {
+      "name": "Harbour at six",
+      "hex": "#0C2B2A",
+      "role": "ink",
+      "share": 15,
+      "note": "The water before the light. All text."
+    },
+    {
+      "name": "Flour",
+      "hex": "#F1F5F3",
+      "role": "paper",
+      "share": 45,
+      "note": "A cold white. Never cream."
+    },
+    {
+      "name": "Sea green",
+      "hex": "#0B7D6C",
+      "role": "primary",
+      "share": 27,
+      "note": "The tide. No bakery in Margate uses it."
+    },
+    {
+      "name": "Three o'clock",
+      "hex": "#F2A23A",
+      "role": "accent",
+      "share": 8,
+      "note": "The afternoon bake: warmer. Times and prices only."
+    },
+    {
+      "name": "Foam",
+      "hex": "#BFE3D8",
+      "role": "support",
+      "share": 5,
+      "note": "Backgrounds behind the green and the ink."
+    }
+  ],
+  "type": {
+    "display": "familjen-grotesk",
+    "text": "schibsted-grotesk",
+    "detail": "dm-mono"
+  },
+  "world": {
+    "gradient": {
+      "stops": [
+        "#0C2B2A",
+        "#0B7D6C",
+        "#F2A23A"
+      ],
+      "angle": 160,
+      "grain": 0.4
+    },
+    "pattern": {
+      "kind": "repeat",
+      "scale": 1
+    },
+    "images": [
+      "../photos/tidewater-loaf.jpg",
+      "../photos/tidewater-harbour.jpg"
+    ],
+    "treatment": "duotone",
+    "keepWarmth": true
+  },
+  "applications": [
+    "bag",
+    "sign",
+    "cup",
+    "social",
+    "tote"
+  ]
+}

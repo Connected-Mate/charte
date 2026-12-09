@@ -1,0 +1,176 @@
+{
+  "slug": "coupure",
+  "name": "Coupure",
+  "business": {
+    "description": "A rota tool for restaurants that close between lunch and dinner. I was a head waiter for nine years and I built the thing I never had: the week's rota, sent by text, that the team can swap without calling me.",
+    "facts": [
+      "Made for restaurants with split shifts: lunch service, a break, dinner service",
+      "Staff get the rota and swap shifts by text message, with no app to install",
+      "It refuses any rota that breaks the 11 hours of rest the law requires between two days",
+      "The rota goes out every Thursday at 3 pm",
+      "29 euros a month per restaurant, whatever the size of the team",
+      "Built in Nantes by Inès, head waiter for nine years, and used by 140 restaurants"
+    ],
+    "competitors": [
+      {
+        "name": "Plannio",
+        "colours": [
+          "#2F6BFF"
+        ],
+        "note": "generic staff planning, per-user price"
+      },
+      {
+        "name": "Shiftly",
+        "colours": [
+          "#6C4CF1"
+        ],
+        "note": "retail and restaurants, purple gradient"
+      },
+      {
+        "name": "Kitchn Rota",
+        "colours": [
+          "#19B37B"
+        ],
+        "note": "UK tool, app only"
+      },
+      {
+        "name": "Staffeo",
+        "colours": [
+          "#FF5A4E"
+        ],
+        "note": "HR suite with payroll"
+      }
+    ],
+    "audience": "Owners and managers of independent restaurants with 5 to 30 staff",
+    "locale": "en"
+  },
+  "sentence": "The rota for restaurants that close between lunch and dinner: the team swaps shifts by text, and it refuses any week that breaks the 11 hours of rest.",
+  "tagline": "Lunch. Break. Dinner.",
+  "direction": {
+    "title": "The empty slot",
+    "rationale": "The split shift is the fact the generic tools ignore, and it is already the name: the break is drawn, not hidden."
+  },
+  "symbol": {
+    "grid": 24,
+    "meaning": "One day on the rota: lunch, the break left empty, dinner.",
+    "shapes": [
+      {
+        "type": "rect",
+        "x": 1,
+        "y": 5,
+        "w": 6.6,
+        "h": 14,
+        "rx": 1.6,
+        "fill": "primary"
+      },
+      {
+        "type": "rect",
+        "x": 8.7,
+        "y": 5,
+        "w": 6.6,
+        "h": 14,
+        "rx": 1.6,
+        "fill": "primary"
+      },
+      {
+        "type": "rect",
+        "x": 10.2,
+        "y": 6.5,
+        "w": 3.6,
+        "h": 11,
+        "rx": 0.5,
+        "op": "subtract"
+      },
+      {
+        "type": "rect",
+        "x": 16.4,
+        "y": 5,
+        "w": 6.6,
+        "h": 14,
+        "rx": 1.6,
+        "fill": "primary"
+      }
+    ]
+  },
+  "wordmark": {
+    "text": "Coupure",
+    "font": "young-serif",
+    "weight": 400,
+    "tracking": -5,
+    "case": "as-is",
+    "tweak": {
+      "letter": 3,
+      "kind": "cut",
+      "note": "The p is cut through, like the day."
+    }
+  },
+  "palette": [
+    {
+      "name": "Closing time",
+      "hex": "#221A24",
+      "role": "ink",
+      "share": 20,
+      "note": "Text and dark screens."
+    },
+    {
+      "name": "Tablecloth",
+      "hex": "#F3F3F0",
+      "role": "paper",
+      "share": 45,
+      "note": "Clean, slightly grey white."
+    },
+    {
+      "name": "Mustard",
+      "hex": "#B67C00",
+      "role": "primary",
+      "share": 22,
+      "note": "The pot on every table. No rota tool is mustard."
+    },
+    {
+      "name": "Ticket",
+      "hex": "#F2C230",
+      "role": "accent",
+      "share": 8,
+      "note": "The order ticket on the pass: today, now, your shift."
+    },
+    {
+      "name": "House red",
+      "hex": "#7A2E3B",
+      "role": "support",
+      "share": 5,
+      "note": "Warnings: a week that breaks the rest rule."
+    }
+  ],
+  "type": {
+    "display": "young-serif",
+    "text": "dm-sans",
+    "detail": "dm-mono"
+  },
+  "world": {
+    "gradient": {
+      "stops": [
+        "#F2C230",
+        "#B67C00",
+        "#7A2E3B"
+      ],
+      "angle": 120,
+      "grain": 0.3
+    },
+    "pattern": {
+      "kind": "repeat",
+      "scale": 1
+    },
+    "images": [
+      "../photos/coupure-pass.jpg",
+      "../photos/coupure-kitchen-1950s.jpg"
+    ],
+    "treatment": "duotone"
+  },
+  "applications": [
+    "app",
+    "social",
+    "card",
+    "poster",
+    "sign"
+  ]
+}

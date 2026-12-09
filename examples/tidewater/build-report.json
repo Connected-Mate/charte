@@ -1,0 +1,153 @@
+{
+  "slug": "tidewater",
+  "name": "Tidewater",
+  "sentence": "Bread comes in twice a day, like the tide: 6 am and 3 pm, on the harbour in Margate.",
+  "steps": [
+    {
+      "tool": "brand_start",
+      "ok": true,
+      "ms": 12,
+      "args": [
+        "name",
+        "business"
+      ],
+      "images": 0,
+      "detail": "BRAND START. Nothing is drawn yet. Work in this order:\n1. No essential fact is missing.\n2. Write the one sentence only this business can say, using only the facts given. Test: swap in a competitor's name. If the sentence is still true, it is not the sentence.\n3. Propose exactly 3 directions (sentenc"
+    },
+    {
+      "tool": "colour_space",
+      "ok": true,
+      "ms": 132,
+      "args": [
+        "competitors",
+        "slug"
+      ],
+      "images": 1,
+      "detail": "{\n  \"competitorHues\": [\n    {\n      \"h\": 4.1,\n      \"count\": 1\n    },\n    {\n      \"h\": 41.9,\n      \"count\": 1\n    },\n    {\n      \"h\": 53.9,\n      \"count\": 1\n    },\n    {\n      \"h\": 79.8,\n      \"count\": 1\n    },\n    {\n      \"h\": 263.1,\n      \"count\": 1\n    }\n  ],\n  \"greys\": 1,\n  \"gaps\": [\n    {\n     "
+    },
+    {
+      "tool": "list_fonts",
+      "ok": true,
+      "ms": 1,
+      "args": [],
+      "images": 0,
+      "detail": "15 fonts, all OFL-1.1 (sources and copyright: fonts/LICENCES.md).\n- instrument-sans — Instrument Sans (sans; weights 400, 500, 700; OFL-1.1)\n  Precise contemporary grotesque, slightly condensed, crisp terminals. Editorial and tidy without feeling corporate.\n- dm-sans — DM Sans (sans; weights 400, 50"
+    },
+    {
+      "tool": "set_wordmark",
+      "ok": true,
+      "ms": 89,
+      "args": [
+        "wordmark",
+        "symbol",
+        "palette",
+        "spec",
+        "outDir"
+      ],
+      "images": 1,
+      "detail": "Font: Familjen Grotesk 700 (OFL-1.1).\nRedrawn letter: \"w\" (index 4), notch.\nImage: plain vs redrawn (top), horizontal and stacked lockups (bottom).\nSaved: examples/tidewater/logo/wordmark.svg, examples/tidewater/logo/wor"
+    },
+    {
+      "tool": "draw_symbol",
+      "ok": true,
+      "ms": 113,
+      "args": [
+        "symbol",
+        "palette",
+        "spec",
+        "outDir"
+      ],
+      "images": 1,
+      "detail": "Meaning: A round loaf sliced once and shifted: the top half is the 6 am bake, the bottom half the 3 pm bake.\nLeft to right: construction, 512 px, then 64 px, 16 px, 16 px enlarged x8.\nSaved: examples/tidewater/logo/symbol.svg, …"
+    },
+    {
+      "tool": "brand_world",
+      "ok": true,
+      "ms": 3539,
+      "args": [
+        "spec",
+        "palette",
+        "symbol",
+        "world",
+        "images",
+        "outDir"
+      ],
+      "images": 3,
+      "detail": "{\n  \"pieces\": [\n    {\n      \"name\": \"gradient\"\n    },\n    {\n      \"name\": \"pattern-repeat\"\n    },\n    {\n      \"name\": \"pattern-crop\"\n    },\n    {\n      \"name\": \"image-1-duotone\",\n      \"from\": \"examples/photos/tidewater-loaf.jpg\"\n    },\n    {\n      \"name\": \"im"
+    },
+    {
+      "tool": "check_brand",
+      "ok": true,
+      "ms": 17,
+      "args": [
+        "spec"
+      ],
+      "images": 0,
+      "detail": "PASS: every gate is green. Next: render_board.\n\n[ok]   sentence-facts: The sentence states nothing beyond the facts given.\n[ok]   symbol-meaning: The symbol says one thing: \"A round loaf sliced once and shifted: the top half is the 6 am bake, the bottom half the 3 pm bake.\"\n[ok]   contrast: All 5 te"
+    },
+    {
+      "tool": "render_board",
+      "ok": true,
+      "ms": 1724,
+      "args": [
+        "spec",
+        "outDir"
+      ],
+      "images": 1,
+      "detail": "Brand board written to examples/tidewater/board.png (3200×2000)."
+    },
+    {
+      "tool": "render_book",
+      "ok": true,
+      "ms": 4817,
+      "args": [
+        "spec",
+        "outDir"
+      ],
+      "images": 1,
+      "detail": "Brand book written to examples/tidewater/book.pdf (15 pages, 16:10 landscape, selectable text, vector logos).\nPage previews: examples/tidewater/book/page-01.png … page-15.png\nContact sheet: …"
+    },
+    {
+      "tool": "export_brand",
+      "ok": true,
+      "ms": 9284,
+      "args": [
+        "spec",
+        "out_dir"
+      ],
+      "images": 1,
+      "detail": "Brand exported to examples/tidewater\n66 files:\n- board.png\n- book.pdf\n- book/contact-sheet.png\n- book/page-01.png\n- book/page-02.png\n- book/page-03.png\n- book/page-04.png\n- book/page-05.png\n- book/page-06.png\n- book/page-07.png\n- book/page-08.png\n- book/page-0"
+    },
+    {
+      "tool": "blind_test",
+      "ok": true,
+      "ms": 3,
+      "args": [
+        "board",
+        "sentence"
+      ],
+      "images": 0,
+      "detail": "BLIND TEST: run it now, do not answer the questions yourself (you know the brief, so your answers do not count).\n\n1. Start a fresh sub-agent with no context. Give it ONLY the image below and the prompt below. Do not give it the sentence, the name of the method, the spec or any hint.\n   Image: …"
+    }
+  ],
+  "files": {
+    "board": 446007,
+    "bookPages": 15,
+    "bookPdf": 3052853,
+    "tokens.css": true,
+    "tokens.json": true,
+    "logo/symbol.svg": true,
+    "logo/wordmark.svg": true,
+    "logo/lockup-horizontal.svg": true,
+    "logo/lockup-stacked.svg": true
+  },
+  "colour": {
+    "primary": "#0B7D6C",
+    "hue": 179,
+    "nearestCompetitorHue": 85,
+    "inGap": "80°→263° (183° free)",
+    "ok": true
+  },
+  "checksPass": true,
+  "ok": true
+}

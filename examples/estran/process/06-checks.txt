@@ -1,0 +1,8 @@
+PASS: every gate is green. Next: render_board.
+
+[ok]   sentence-facts: The sentence states nothing beyond the facts given.
+[ok]   symbol-meaning: The symbol says one thing: "Three seaweeds hanging from one rope: kombu, wakame, dulse."
+[ok]   contrast: All 5 text pairs pass: body text (ink on paper) #1E1B2E/#EEF0F3 = 14.7:1 (needs 4.5:1); logo and headings (Dulse on paper) #8E2A5C/#EEF0F3 = 6.98:1 (needs 3:1); text on primary block (paper on Dulse) #EEF0F3/#8E2A5C = 6.98:1 (needs 4.5:1); text on accent block (ink on Kombu gold) #1E1B2E/#D9A21B = 7.3:1 (needs 4.5:1); text on support block (ink on Low tide) #1E1B2E/#B9AFC6 = 8:1 (needs 4.5:1).
+[ok]   favicon-16: Reads at 16px (ink 33%, 1 part(s), 2 opening(s), 78 solid pixels).
+[ok]   font-licence: All fonts are OFL (free for commercial use): bricolage-grotesque, hanken-grotesk, ibm-plex-mono.
+[ok]   default-brand: Not a default brand: artisan 0/4; startup 0/5; monogram 0/4; luxury 1/5 (gold).
