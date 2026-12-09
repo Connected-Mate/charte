@@ -101,6 +101,61 @@ async function photoSet(slug, dir, out, spec) {
   return { w, h, chosen, before: `examples/${slug}/photo-before.webp`, beforeThumb: `examples/${slug}/photo-before-s.webp`, treatments, use };
 }
 
+
+/** The pieces of the brand, chapter by chapter, from what Charte really wrote for it. */
+async function brandPieces(slug, dir, out, spec) {
+  const p = {};
+  if (spec) {
+    p.sentence = spec.sentence;
+    p.tagline = spec.tagline ?? null;
+    p.meaning = spec.symbol?.meaning ?? null;
+    p.facts = (spec.business?.facts ?? []).filter((f) => !/^\[placeholder\]/i.test(f)).slice(0, 5);
+    p.palette = (spec.palette ?? []).map(({ name, hex, role, share }) => ({ name, hex, role, share }));
+    p.fonts = { display: spec.type?.display, text: spec.type?.text, detail: spec.type?.detail ?? null };
+    p.competitors = (spec.business?.competitors ?? []).map(({ name, colours }) => ({ name, colours: colours ?? [] }));
+  }
+  const shots = {};
+  for (const [id, file, width] of [['colour', 'process/02-colour-space.png', 1400], ['wordmark', 'process/03-wordmark.png', 1400], ['symbol', 'process/04-symbol.png', 1280]]) {
+    const from = path.join(dir, file);
+    if (await exists(from)) shots[id] = { src: `examples/${slug}/${id}.webp`, ...(await light(from, path.join(out, `${id}.webp`), { w: width })) };
+  }
+  p.shots = shots;
+  // the brand on things: the three "in use" tiles and the world tile of the real board
+  const boardPng = path.join(dir, 'board.png');
+  const meta = await sharp(boardPng).metadata();
+  const k = meta.width / BOARD.w;
+  p.use = [];
+  if (Math.abs(meta.height / meta.width - BOARD.h / BOARD.w) < 0.01) {
+    for (const t of TILES) {
+      const cut = await sharp(boardPng).extract({ left: Math.round(t.x * k), top: Math.round(t.y * k), width: Math.round(t.w * k), height: Math.round(t.h * k) }).png().toBuffer();
+      const size = await light(cut, path.join(out, `use-${t.id}.webp`), { w: t.id === 'world' ? 1160 : 570 });
+      p.use.push({ id: t.id, src: `examples/${slug}/use-${t.id}.webp`, ...size });
+    }
+  }
+  p.blind = await readBlind(path.join(dir, 'blind-test.md'));
+  return p;
+}
+
+/** blind-test.md → { first: { title, quotes, changed }, rows: [{ q, said, against }], open: [] } */
+async function readBlind(file) {
+  if (!(await exists(file))) return null;
+  const md = await readFile(file, 'utf8');
+  const parts = md.split(/^## /m);
+  const r1 = parts.find((x) => /^Round 1/i.test(x));
+  const first = r1 ? {
+    title: r1.split('\n')[0].replace(/^Round 1\s*[—-]\s*/i, '').trim(),
+    quotes: [...r1.matchAll(/^- "(.+)"\s*$/gm)].map((m) => m[1]),
+    changed: (r1.match(/^What changed:\s*(.+)$/m) ?? [])[1] ?? null,
+  } : null;
+  const rows = [...md.matchAll(/^\| ([^|]+?) \| ([^|]+?) \| ([^|]+?) \|$/gm)]
+    .map((m) => ({ q: m[1].trim(), said: m[2].trim(), against: m[3].trim() }))
+    .filter((r) => !/^-+$/.test(r.q) && r.q !== 'Question');
+  const verdictPart = parts.find((x) => /^Verdict/i.test(x)) ?? '';
+  const verdict = verdictPart.split('\n')[0].replace(/^Verdict:\s*/i, '').trim() || null;
+  const open = [...verdictPart.matchAll(/^- (.+)$/gm)].map((m) => m[1].trim());
+  return { first, rows, verdict, open };
+}
+
 const brands = [];
 const slugs = (await exists(src)) ? (await readdir(src, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort() : [];
 
@@ -126,6 +181,7 @@ for (const slug of slugs) {
     }
   }
   const entry = { slug, name, board: { src: `examples/${slug}/board.webp`, ...board }, pages };
+  try { Object.assign(entry, await brandPieces(slug, dir, out, spec)); } catch (err) { console.warn(`${slug}: pieces skipped (${err.message})`); }
 
   try {
     const photo = await photoSet(slug, dir, out, spec);
@@ -138,8 +194,16 @@ const withPhoto = brands.filter((b) => b.photo).map((b) => b.slug);
 const photoFrom = PHOTO_FIRST.find((s) => withPhoto.includes(s)) ?? withPhoto[0] ?? null;
 
 await mkdir(dst, { recursive: true });
+// "Claude alone": the same request as the article, no Charte (examples/plain-claude/) — the top of its page
+let plain = null;
+const plainPng = path.join(src, 'plain-claude', 'tidewater.png');
+if (await exists(plainPng)) {
+  const m = await sharp(plainPng).metadata();
+  const top = await sharp(plainPng).extract({ left: 0, top: 0, width: m.width, height: Math.min(m.height, Math.round(m.width * 2.31)) }).png().toBuffer();
+  plain = { src: 'examples/plain-tidewater.webp', ...(await light(top, path.join(dst, 'plain-tidewater.webp'), { w: 900 })) };
+}
 await writeFile(
   path.join(dst, 'manifest.js'),
-  `// Written by site/sync-examples.mjs from ../examples/<slug>/ — do not edit by hand.\nwindow.CHARTE_EXAMPLES = ${JSON.stringify({ brands, photoFrom })};\n`,
+  `// Written by site/sync-examples.mjs from ../examples/<slug>/ — do not edit by hand.\nwindow.CHARTE_EXAMPLES = ${JSON.stringify({ brands, photoFrom, plain })};\n`,
 );
 console.log(`${brands.length} brand(s) wired: ${brands.map((b) => `${b.slug} (${b.pages.length} pages)`).join(', ') || 'none yet'}; photos: ${withPhoto.map((x) => `${x} (${brands.find((b) => b.slug === x).photo.treatments.length} treatments)`).join(', ') || 'none'}; leads: ${photoFrom ?? 'none'}`);

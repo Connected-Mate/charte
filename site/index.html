@@ -149,6 +149,42 @@
   </ul>
 </section>
 
+<section class="sec versus" id="comparaison">
+  <div class="sec-head reveal">
+    <h2 data-i18n="vsTitle">Même boulangerie. Même demande.</h2>
+    <p data-i18n="vsText">« Fais une identité de marque pour Tidewater, une boulangerie au levain sur le port de Margate. » La demande de l'article, refaite pour de vrai.</p>
+  </div>
+  <div class="vs">
+    <figure class="vs-side alone reveal">
+      <div class="vs-shot page" id="vs-plain"><span class="scroll"></span></div>
+      <figcaption>
+        <h3 data-i18n="vsAlone">Claude seul</h3>
+        <p class="vs-say" data-i18n="vsAloneSay">Pas moche. Juste chaque choix laissé par défaut : remplace le nom par n'importe quelle boulangerie du bord de mer, personne ne verra la différence.</p>
+        <ul class="flags">
+          <li data-i18n="vsA1">Nom en serif, comme tout le monde</li>
+          <li data-i18n="vsA2">Crème et terracotta : la marque « artisan »</li>
+          <li data-i18n="vsA3">Une icône pain + vagues : la première idée venue</li>
+          <li data-i18n="vsA4">Un menu et des prix inventés</li>
+        </ul>
+      </figcaption>
+    </figure>
+    <figure class="vs-side with reveal">
+      <div class="vs-shot" id="vs-charte"></div>
+      <figcaption>
+        <h3 data-i18n="vsWith">Claude avec Charte</h3>
+        <p class="vs-say" data-i18n="vsWithSay">Chaque choix part d'un fait que seule cette boulangerie peut dire.</p>
+        <ul class="wins">
+          <li data-i18n="vsB1">La phrase d'abord : « Twice a day, like the tide. »</li>
+          <li data-i18n="vsB2">Vert d'eau : aucune boulangerie de Margate ne l'a</li>
+          <li data-i18n="vsB3">Un pain coupé et décalé : la fournée de 6 h et celle de 15 h</li>
+          <li data-i18n="vsB4">Seulement les vrais faits de la boulangerie</li>
+        </ul>
+      </figcaption>
+    </figure>
+  </div>
+  <p class="note vs-src" data-i18n="vsSrc">Les deux pages sont dans le dépôt : <a href="https://github.com/Connected-Mate/charte/tree/main/examples/plain-claude" rel="noopener">la réponse de Claude seul</a>, <a href="https://github.com/Connected-Mate/charte/tree/main/examples/tidewater" rel="noopener">la marque faite avec Charte</a>.</p>
+</section>
+
 <section class="sec how" id="methode">
   <div class="sec-head reveal">
     <h2 data-i18n="howTitle">Cinq étapes, comme en studio.</h2>
@@ -204,9 +240,51 @@
   </ol>
 </section>
 
+<section class="sec brand" id="marque">
+  <div class="sec-head reveal">
+    <h2 data-i18n="bkTitle">Une vraie marque, pièce par pièce.</h2>
+    <p data-i18n="bkText">Une marque, ce n'est pas un logo : ce sont les règles qui font qu'un sac, une enseigne et une appli viennent du même endroit. Voici chaque pièce, telle que Charte l'a faite.</p>
+  </div>
+  <div class="tabs reveal" role="tablist" id="bk-tabs" data-i18n-aria="bkTabs" aria-label="Choisir une marque d'exemple"></div>
+  <ol class="chapters" id="chapters">
+    <li class="ch reveal" data-ch="idea">
+      <div class="ch-text"><span class="ch-n">01</span><h3 data-i18n="c1">L'idée, en une phrase</h3><p data-i18n="c1s">Écrite avant tout dessin, avec tes seuls faits. On remplace le nom par celui d'un concurrent : si la phrase reste vraie, on recommence.</p></div>
+      <div class="ch-viz"><div class="idea" id="ch-idea"><p class="idea-line"></p><ul class="idea-facts"></ul></div></div>
+    </li>
+    <li class="ch reveal" data-ch="symbol">
+      <div class="ch-text"><span class="ch-n">02</span><h3 data-i18n="c2">Le symbole</h3><p data-i18n="c2s">Une seule idée, qu'on peut dire à voix haute. Dessiné sur une grille, vérifié jusqu'à 16 pixels.</p><p class="ch-quote" id="ch-meaning"></p></div>
+      <div class="ch-viz"><div class="shot" id="ch-symbol"></div></div>
+    </li>
+    <li class="ch reveal" data-ch="wordmark">
+      <div class="ch-text"><span class="ch-n">03</span><h3 data-i18n="c3">Le nom</h3><p data-i18n="c3s">Une vraie police libre de droits, puis une lettre redessinée pour que le mot n'appartienne qu'à toi. À gauche la police telle quelle, à droite la version retouchée.</p></div>
+      <div class="ch-viz"><div class="shot" id="ch-wordmark"></div></div>
+    </li>
+    <li class="ch reveal" data-ch="colour">
+      <div class="ch-text"><span class="ch-n">04</span><h3 data-i18n="c4">La couleur que personne n'a</h3><p data-i18n="c4s">Les couleurs des concurrents sont relevées et placées sur le cercle. La marque prend la zone libre, puis chaque couleur reçoit sa part.</p></div>
+      <div class="ch-viz"><div class="shot" id="ch-colour"></div><div class="shares" id="ch-shares"></div></div>
+    </li>
+    <li class="ch reveal" data-ch="type">
+      <div class="ch-text"><span class="ch-n">05</span><h3 data-i18n="c5">Les polices</h3><p data-i18n="c5s">Une pour parler, une pour expliquer. Chacune a son rôle et ses tailles.</p><p class="ch-quote" id="ch-fonts"></p></div>
+      <div class="ch-viz"><div class="shot page" id="ch-type"></div></div>
+    </li>
+    <li class="ch reveal" data-ch="world">
+      <div class="ch-text"><span class="ch-n">06</span><h3 data-i18n="c6">L'univers</h3><p data-i18n="c6s">Ce qui vit autour du logo : dégradés à grain, motifs tirés du symbole, photos imprimées aux couleurs de la marque.</p></div>
+      <div class="ch-viz"><div class="shot" id="ch-world"></div></div>
+    </li>
+    <li class="ch reveal" data-ch="use">
+      <div class="ch-text"><span class="ch-n">07</span><h3 data-i18n="c7">Sur les objets</h3><p data-i18n="c7s">Le sac, l'enseigne, l'appli : la même marque partout, avec tes vraies phrases.</p></div>
+      <div class="ch-viz"><div class="uses" id="ch-use"></div></div>
+    </li>
+    <li class="ch reveal" data-ch="blind">
+      <div class="ch-text"><span class="ch-n">08</span><h3 data-i18n="c8">Le test à l'aveugle</h3><p data-i18n="c8s">Un agent qui ne sait rien de l'activité ne voit que la planche. S'il ne retrouve pas la phrase, la marque n'est pas encore sur la page.</p></div>
+      <div class="ch-viz"><div class="blind" id="ch-blind"></div></div>
+    </li>
+  </ol>
+</section>
+
 <section class="sec get" id="resultat">
   <div class="sec-head reveal">
-    <h2 data-i18n="getTitle">Ce que tu reçois.</h2>
+    <h2 data-i18n="getTitle">Et tous les fichiers.</h2>
   </div>
   <div class="bento">
     <article class="g g-board reveal">
